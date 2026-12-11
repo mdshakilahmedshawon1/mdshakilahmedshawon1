@@ -52,4 +52,56 @@ Building cross-border ventures, e-commerce brands, and AI-automated web solution
 ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 
 ### Business, Finance & E-Commerce
-![Amazon FBA](
+![Amazon FBA](https://img.shields.io/badge/Amazon%20FBA-FF9900?style=for-the-badge&logo=amazon&logoColor=black)
+![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
+![Xero](https://img.shields.io/badge/Xero-13B5EA?style=for-the-badge&logo=xero&logoColor=white)
+
+### Content & Developer Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![OBS Studio](https://img.shields.io/badge/OBS%20Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white)
+
+---
+
+## Featured Ventures & Projects
+
+- **VantureNext LLC** — US LLC formation, registered agent, EIN, and compliance platform for global founders.
+- **Next Step Gadget** — Consumer electronics and smart gadget retail platform in Bangladesh.
+- **ResearchMate** — Academic research consultancy and project support for business students.
+- **Internal AI Automation Tools** — Custom Google AI Studio prototypes for content generation and business operations.
+
+---
+
+## 2026 Goals
+
+- [x] Scale **VantureNext LLC** with white-label bookkeeping and IRS compliance partnerships
+- [x] Expand **Trizor LLC** wholesale supplier network for Amazon FBA
+- [ ] Complete **BSc (Hons) Business Management** top-up degree from Anglia Ruskin University
+- [ ] Build and deploy more AI-powered internal micro-SaaS tools for business automation
+
+---
+
+## Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/mdshakilahamedshawon](https://www.linkedin.com/in/mdshakilahamedshawon/)
+- **Website:** [vanturenextllc.com](https://vanturenextllc.com)
+- **GitHub:** [github.com/mdshakilahmedshawon1](https://github.com/mdshakilahmedshawon1)
+
+---
+
+## GitHub Trophies
+
+<div align="center">
+
+![GitHub Trophies](https://github-trophies.vercel.app/?username=mdshakilahmedshawon1&theme=radical&no-frame=true&row=1&column=6)
+
+### Random Quote
+
+![Random Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+*"Build systems. Build ventures. Build impact."*
+
+[![Profile Views](https://visitcount.itsvg.in/api?id=mdshakilahmedshawon1&icon=0&color=0)](https://visitcount.itsvg.in)
+
+</div>
