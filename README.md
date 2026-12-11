@@ -1,6 +1,3 @@
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/mdshakilahamedshwon](https://www.linkedin.com/in/mdshakilahamedshawon/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@MdShakilAhamedShawon-e6q) 
-
 # Hello, I'm MD Shakil Ahamed Shawon 👋
 
 ### 🚀 Entrepreneur | 💼 Business Strategist | 🌐 Web & AI Workflow Builder
